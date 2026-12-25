@@ -72,7 +72,7 @@ Every run writes ComfyUI-compatible `.safetensors` files with clean tensor keys 
 - `final.safetensors` — exported on completion
 - `checkpoints/latest.pt` — full optimizer/RNG/scheduler resume state
 
-Load any `.safetensors` output directly in `dsci-comfyui` via **DSCI Load Embedding**.
+Load any `.safetensors` output directly in `dsci-comfyui` via **Load DSCI Embedding**.
 
 ## Memory modes
 
