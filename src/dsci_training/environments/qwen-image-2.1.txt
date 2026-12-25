@@ -1,0 +1,11 @@
+# Qwen Image 2.1 backend dependencies (standalone QwenImage21Pipeline adapter).
+PyYAML>=6.0.2,<7
+torch>=2.5,<2.9
+torchvision>=0.20,<0.24
+numpy>=1.26,<3
+diffusers @ git+https://github.com/huggingface/diffusers.git@80c7ed262aeffbeb43ef13ae04baeb9b84515a69
+transformers>=5.17,<5.18
+accelerate>=1.0,<2
+safetensors>=0.5,<1
+huggingface-hub>=1,<2
+Pillow>=10,<13

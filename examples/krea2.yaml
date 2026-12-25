@@ -1,0 +1,14 @@
+model: krea2
+data: ../data/style
+output: ../runs/krea2-style
+steps: 3750
+tokens: 5
+optimizer: adamw
+lr: 0.0003
+schedule: constant
+warmup_steps: 0
+resolution: 1024
+batch_size: 1
+accumulation: 1
+seed: 42
+save_every: 250

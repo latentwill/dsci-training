@@ -1,0 +1,14 @@
+model: qwen-image-2.1
+data: ../data/style
+output: ../runs/qwen-image-2.1-style
+steps: 2000
+tokens: 4
+optimizer: adamw
+lr: 0.00075
+schedule: constant
+warmup_steps: 0
+resolution: 512
+batch_size: 1
+accumulation: 1
+seed: 42
+save_every: 250

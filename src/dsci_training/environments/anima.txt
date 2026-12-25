@@ -1,0 +1,13 @@
+# Anima backend dependencies.
+PyYAML>=6.0.2,<7
+torch>=2.5,<2.9
+torchvision>=0.20,<0.24
+numpy>=1.26,<3
+Pillow>=10,<13
+transformers>=5,<6
+accelerate>=1,<2
+safetensors>=0.5,<1
+huggingface-hub>=1.26,<2
+sentencepiece>=0.2,<1
+protobuf>=4,<7
+diffusers @ git+https://github.com/huggingface/diffusers.git@c5469b7ceb606edd7ba6570dcd17d38590a18db6

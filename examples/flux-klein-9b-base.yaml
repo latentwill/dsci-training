@@ -1,0 +1,14 @@
+model: flux-klein-9b-base
+data: ../data/style
+output: ../runs/flux-klein-9b-base-style
+steps: 2000
+tokens: 16
+optimizer: adamw
+lr: 0.003
+schedule: constant
+warmup_steps: 0
+resolution: 512
+batch_size: 1
+accumulation: 1
+seed: 42
+save_every: 250
